@@ -1,0 +1,4 @@
+[theme]
+# Accent color for widgets (filter tags, dropdown focus, active tab, buttons).
+# Same blue as the Ending AUM trend line in app.py.
+primaryColor = "#0068C9"
